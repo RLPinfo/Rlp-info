@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08752d">
+<meta name="description" content="RLP से संबंधित सार्वजनिक जानकारी, समाचार और कार्यक्रमों का स्वतंत्र सूचना ऐप।">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<title>RLP सूचना केंद्र</title>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="mark">RLP</div><div><h1>RLP सूचना केंद्र</h1><p>राष्ट्रीय लोकतांत्रिक पार्टी</p></div></div>
+  <span class="tag">स्वतंत्र सूचना ऐप</span>
+</header>
+<main>
+  <section class="hero">
+    <div class="bottle" aria-hidden="true">▥</div>
+    <h2>RLP सार्वजनिक सूचना केंद्र</h2>
+    <p>समाचार, सार्वजनिक कार्यक्रम, फोटो और वीडियो एक ही जगह।</p>
+  </section>
+  <nav class="tiles" aria-label="मुख्य अनुभाग">
+    <a href="#news">📰 <span>समाचार</span></a>
+    <a href="#about">ℹ️ <span>पार्टी परिचय</span></a>
+    <a href="#events">📅 <span>कार्यक्रम</span></a>
+    <a href="#gallery">🖼️ <span>फोटो गैलरी</span></a>
+    <a href="#videos">▶️ <span>वीडियो</span></a>
+    <a href="#contact">☎️ <span>संपर्क</span></a>
+  </nav>
+  <section class="panel" id="news">
+    <h2>ताज़ा समाचार</h2>
+    <p class="notice">यहाँ प्रकाशित करने से पहले हर खबर का स्रोत और तारीख जोड़ें।</p>
+    <article><h3>समाचार जल्द जोड़े जाएंगे</h3><p>अभी इस ऐप में कोई अपुष्ट समाचार प्रकाशित नहीं किया गया है।</p></article>
+  </section>
+  <section class="panel" id="about"><h2>पार्टी परिचय</h2><p>इस स्थान पर पार्टी का सत्यापित सार्वजनिक परिचय, इतिहास और आधिकारिक स्रोतों के लिंक जोड़ें।</p></section>
+  <section class="panel" id="events"><h2>कार्यक्रम</h2><p>सार्वजनिक कार्यक्रमों की पुष्टि की गई तारीख, स्थान और स्रोत यहाँ जोड़ें।</p></section>
+  <section class="panel" id="gallery"><h2>फोटो गैलरी</h2><p>केवल अपनी या उपयोग की अनुमति प्राप्त तस्वीरें जोड़ें।</p></section>
+  <section class="panel" id="videos"><h2>वीडियो</h2><p>यहाँ सार्वजनिक वीडियो के लिंक जोड़े जा सकते हैं।</p></section>
+  <section class="panel" id="contact"><h2>संपर्क</h2><p>संपर्क ईमेल: <strong>[अपना अधिकृत ईमेल यहाँ जोड़ें]</strong></p></section>
+  <section class="disclaimer"><strong>अस्वीकरण:</strong> यह एक स्वतंत्र सूचना परियोजना है। यह राष्ट्रीय लोकतांत्रिक पार्टी का आधिकारिक ऐप नहीं है और पार्टी द्वारा अनुमोदित होने का दावा नहीं करता। जानकारी प्रकाशित करने से पहले स्रोत और अनुमति की जाँच करें।</section>
+</main>
+<footer>RLP सूचना केंद्र · स्वतंत्र सार्वजनिक जानकारी</footer>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+}
+</script>
+</body>
+</html>
